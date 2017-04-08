@@ -12,5 +12,5 @@
   * Node.js plugin contacts internal Arduino via serial
     * [node-serialport](https://github.com/EmergingTechnologyAdvisors/node-serialport)
   * Arduino controls lights
-   * [DMX](http://playground.arduino.cc/Learning/DMX)
-   * [Artnet Arduino](https://github.com/natcl/Artnet)
+    * [DMX](http://playground.arduino.cc/Learning/DMX)
+    * [Artnet Arduino](https://github.com/natcl/Artnet)

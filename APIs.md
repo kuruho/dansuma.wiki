@@ -1,5 +1,6 @@
 Frontend (per ora sono abbozzate cosi poi eventualmente le porto su swagger)
 ```
+/// Return the state, current song (and the id of the winner for later use)
 // GET /state
 
 {
@@ -13,6 +14,7 @@ Frontend (per ora sono abbozzate cosi poi eventualmente le porto su swagger)
 }
 // to do merge with {current_user: 54321}
 
+/// Return 4 or 5 songs to choose
 // GET /songlist
 
 [
@@ -28,6 +30,7 @@ Frontend (per ora sono abbozzate cosi poi eventualmente le porto su swagger)
     }
 ]
 
+/// It sends the voted song and the user_is which voted the song
 // POST /vote
 
 {

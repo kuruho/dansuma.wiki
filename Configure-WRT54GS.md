@@ -6,4 +6,8 @@ TODO
 * Ownership ID: FF9425N3
 * Device ID: SHQW2UGH
 
+### Restore Factory Defaults
+
+See <https://routers-reset.info/blog/routers/hard-reset-linksys-wrt54g/>
+
 <!-- EOF -->

@@ -10,4 +10,6 @@ TODO
 
 See <https://routers-reset.info/blog/routers/hard-reset-linksys-wrt54g/>
 
+Connect to <http://192.168.1.1/>
+
 <!-- EOF -->

@@ -1,4 +1,4 @@
-TODO
+### Router identifier
 
 * Mode: WRT54GS v.2
 * Serial No: CGN30E414841
@@ -11,5 +11,32 @@ TODO
 See <https://routers-reset.info/blog/routers/hard-reset-linksys-wrt54g/>
 
 Connect to <http://192.168.1.1/>
+
+Internet Setup
+
+* Internet Connection Type: Automatic Configuration - DHCP
+* Router name: kuruho
+* Host Name: (none)
+* Domain Name: (none)
+* MTU: Auto
+* Size: 1500
+
+Network Setup
+
+Router IP
+
+* Local IP Address: 192.168.40.1
+* Subnet Mask: 255.255.255.0
+
+Network Address Server Settings (DHCP)
+
+* DHCP Server: Enable
+* Starting IP Address: 192.168.40.100
+* Maximum Number of DHCP Users: 50
+
+Time Setting
+
+* Time Zone: (GMT+01:00) France, Germany, Italy
+* Automatically adjust clock for daylight saving changes: Yes
 
 <!-- EOF -->

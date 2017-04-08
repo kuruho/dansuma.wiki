@@ -12,7 +12,7 @@ See <https://routers-reset.info/blog/routers/hard-reset-linksys-wrt54g/>
 
 ### Configure Router
 
-Connect to <http://192.168.1.1/> (default login: `admin`, password: none)
+Connect to <http://192.168.1.1/> (default login: `admin`, default password: `admin`)
 
 #### Setup > Basic Setup
 
@@ -44,5 +44,22 @@ Time Setting
 * Automatically adjust clock for daylight saving changes: Yes
 
 Save settings, then browse <http://192.168.40.1>
+
+#### Administration > Management
+
+Router Password
+
+Local Router Access
+
+* Router Password: `xxxx`
+
+Web Access
+
+* Access Server: HTTP
+* Wireless Access Web: Enable
+
+Remote Router Access: Disable
+
+UPnP: Enable
 
 <!-- EOF -->

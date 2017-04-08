@@ -13,6 +13,7 @@
 
 * [x] @gmacario: Request AWS instance (TODO)
 * [x] @gmacario: Bring up easy-jenkins
+* [ ] @gmacario: Configure Wi-Fi Router
 * [ ] TODO
 
 <!-- EOF -->

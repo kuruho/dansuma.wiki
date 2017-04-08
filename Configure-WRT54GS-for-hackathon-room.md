@@ -45,6 +45,13 @@ Time Setting
 
 Save settings, then browse <http://192.168.40.1>
 
+#### Wireless > Basic Wireless Settings
+
+* Wireless Network Mode: Mixed
+* Wireless Network Name (SSID): `kuruho`
+* Wireless Channel: ?
+* Wireless SSID Broadcast: Enable
+
 #### Administration > Management
 
 Router Password

@@ -43,4 +43,6 @@ Time Setting
 * Time Zone: (GMT+01:00) France, Germany, Italy
 * Automatically adjust clock for daylight saving changes: Yes
 
+Save settings, then browse <http://192.168.40.1>
+
 <!-- EOF -->

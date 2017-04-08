@@ -7,7 +7,7 @@
 
 ### Project
 
-- short desc (120 chars): ..
+- short desc (120 chars): Playlist poll for elder people with visual feedback
 - long desc: ..
 
 ### Team Members

@@ -32,6 +32,3 @@
 ### Slides
 
 ..
-### Needs
-- Router
-- Speakers

@@ -2,6 +2,8 @@
 
 - audio/video https://meet.jit.si/nonhocapitolol
 - chat text https://t.me/joinchat/AAAAAEDMR-tn6fcPLTBd1A
+- APIs https://github.com/kuruho/projectname/wiki/APIs
+- UIs https://github.com/kuruho/projectname/wiki/APIs
 
 ### Project
 

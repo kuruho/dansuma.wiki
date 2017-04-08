@@ -21,6 +21,7 @@
 ### Roles and Responsibilities (TBV)
 
 | Role            | Gianpaolo | Luigi | Gianfranco | Valerio | Luca |
+|-----------------|-----------|-------|------------|---------|------|
 | NewCo President |           |
 | NewCo CEO       |           |       |
 | | | | 

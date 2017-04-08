@@ -1,5 +1,5 @@
-* [ ] @gmacario: Power supply for Dell
-* [ ] @gmacario: Router Wi-Fi
+* [x] @gmacario: Power supply for Dell
+* [x] @gmacario: Router Wi-Fi WRTG-54L
 * [x] @gmacario: Cavi Ethernet
 * [x] Desktop Speakers
 * [ ] @valerio: Dimmer DMX with ArtNET interface

@@ -10,11 +10,22 @@
 - short desc (120 chars): ..
 - long desc: ..
 
-### Team Roles
+### Team Members
 
-- Luigi js, linux, svg
-- Gianpaolo docker, continuos integration,..
-- ..
+1. [Gianpaolo Macario](https://github.com/gmacario)
+2. [Luigi Maselli](https://github.com/grigio)
+3. [Gianfranco Poncini](https://github.com/Muwattalli)
+4. [Valerio Sacchetto](https://github.com/zakkos) (with help from [Gloria Puppi](https://github.com/gloryp))
+5. [Luca Belluccini](https://github.com/lucabelluccini) (remotely from Nice)
+
+### Roles and Responsibilities (TBV)
+
+| Role            | Gianpaolo | Luigi | Gianfranco | Valerio | Luca |
+| NewCo President |           |
+| NewCo CEO       |           |       |
+| | | | 
+| Continuous Integration | R | S | - | - | S? |
+
 
 ### Slides
 

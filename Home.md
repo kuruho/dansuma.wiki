@@ -14,7 +14,6 @@
 - Gianpaolo docker, continuos integration,..
 - ..
 
-
 ### Slides
 
 ..

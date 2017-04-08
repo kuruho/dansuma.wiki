@@ -57,6 +57,9 @@ Save settings, then browse <http://192.168.40.1>
 * Security Mode: WPA2 Personal
 * WPA Algorithms: TKIP+AES
 * WPA Shared Key: `xxxx` (see Telegram)
+* Group Key Renewal: 3600 seconds
+
+then click "Save Settings"
 
 #### Administration > Management
 

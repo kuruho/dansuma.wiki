@@ -25,7 +25,7 @@
 | NewCo President |           |
 | NewCo CEO       |           |       |
 | CTO Frontend    |           |   X    |           |         |      |
-| | | | 
+| Backend Dev     |           |        |           |         | X |
 | Continuous Integration | R | S | - | - | S? |
 
 

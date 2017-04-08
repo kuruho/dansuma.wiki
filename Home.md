@@ -33,5 +33,5 @@
 
 ..
 ### Needs
-Router
-Speakers
+- Router
+- Speakers

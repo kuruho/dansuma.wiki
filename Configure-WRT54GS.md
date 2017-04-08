@@ -1,5 +1,6 @@
 TODO
 
+* Mode: WRT54GS v.2
 * Serial No: CGN30E414841
 * Mac Address: 00:13:10:83:01:79
 * Ownership ID: FF9425N3

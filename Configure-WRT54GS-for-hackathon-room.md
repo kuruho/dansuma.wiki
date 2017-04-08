@@ -52,6 +52,12 @@ Save settings, then browse <http://192.168.40.1>
 * Wireless Channel: ?
 * Wireless SSID Broadcast: Enable
 
+#### Wireless > Wireless Security
+
+* Security Mode: WPA2 Personal
+* WPA Algorithms: TKIP+AES
+* WPA Shared Key: `xxxx` (see Telegram)
+
 #### Administration > Management
 
 Router Password

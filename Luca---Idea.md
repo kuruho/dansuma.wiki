@@ -4,7 +4,7 @@
    * [CMU Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorialandroid)
    * [API.AI](https://api.ai/) with [SDK](https://github.com/api-ai/apiai-android-client)
  * Voice commands are adapted into Volumio WebSocket calls
- * [Autobahn|Android](http://autobahn.ws/android/)
+   * [Autobahn|Android](http://autobahn.ws/android/)
 
 # Plugin for Volumio, running on Udoo
 

@@ -9,13 +9,13 @@ Summary
 |                 |                       |                 |                             |   |
 |                 |                       |                 |                             |   |
 | staging-volumio1 | 192.168.40.61 (Wi-Fi) | Raspberry Pi3  | Volumio 2.129-2017-03-23-pi |   |
-| staging-udooneo  | 192.168.40.65 (Wi-Fi) | UDOO Neo Full  | udoobuntu-udoo-neo-desktop_2.1.2 |   |
+| staging-udooneo  | 192.168.40.65 (Wi-Fi) | UDOO Neo Extended | udoobuntu-udoo-neo-desktop_2.1.2 |   |
 |                 |                       |                 |                             |   |
 |                 |                       |                 |                             |   |
 | ponc-volumio1   | 192.168.40.81 (Wi-Fi) | Raspberry Pi3   | Volumio 2.129-2017-03-23-pi |   |
 |                 |                       |                 |                             |   |
 |                 |                       |                 |                             |   |
-| udooneogm??     | ?                     | UDOO Neo        | UDOObuntu 2.1.2?            | |
+| udooneogm??     | ?                     | UDOO Neo ?      | UDOObuntu 2.1.2?            | |
 | chipgm32        | 192.168.40.(DHCP)     | C.H.I.P.        | Debian GNU/Linux 8 (jessie) | |
 | itm-gpaolo-w10  | 192.168.40.(DHCP)     | Dell Precision? | MS Windows 10 Professional  | @gmacario laptop |
 |                 |                       |                 |                             |   |

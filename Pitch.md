@@ -20,7 +20,7 @@ In particular Dansuma is designed to help older people socialize and express the
 
 #### #4 Product
 
-Dansuma is tasked with creating a poll of 5 songs among those of a VolumIO playlist and ask its users, via a web service, to cast a vote. Right before the currently playing song ends, Dansuma enqueue in the playlist the song that received the most votes. At the same time the poll for the next song to play is sent to te users.  
+Dansuma is tasked with creating a poll of 5 songs among those of a VolumIO playlist and asks its users, via a web service, to cast a vote. Right before the currently playing song ends, Dansuma enqueues in the playlist the song that received the most votes. At the same time the poll for the next song to play is sent to the users.  
 Optionally lights can be driven through standard protocols such as ArtNET.  
 
 #### #5 Business model

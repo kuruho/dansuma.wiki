@@ -8,6 +8,7 @@ Summary
 | kuruho-dimmer | 192.168.40.49 (Eth) | ARTnet Node | xxx |   |
 |                 |                     |                 |                             |   |
 | staging-volumio1   | 192.168.40.61 (Wi-Fi) | Raspberry Pi3 | Volumio 2.129-2017-03-23-pi |   |
+| staging-udooneo    | 192.168.40.65 (Wi-Fi) | UDOO Neo | udoobuntu-udoo-neo-desktop_2.1.2 |   |
 |                 |                   |                 |                             |   |
 | ponc-volumio1   | 192.168.40.81 (Wi-Fi) | Raspberry Pi3 | Volumio 2.129-2017-03-23-pi |   |
 |                 |                   |                 |                             |   |

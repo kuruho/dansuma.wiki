@@ -13,7 +13,6 @@ git clone https://github.com/kuruho/frontend
 cd frontend
 npm install
 
-# as root
 PORT=8000 WEBSOCKET=http://localhost:8001 npm start
 ```
 

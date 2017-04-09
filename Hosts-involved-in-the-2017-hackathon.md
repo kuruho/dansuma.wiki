@@ -7,9 +7,9 @@ Summary
 | kuruho-udooquad | 192.168.40.15 (Eth) | UDOO Quad       | Ubuntu 12.04 LTS (GNU/Linux 3.0.35 armv7l) | MicroSD card provided by UDOO Team |
 | kuruho-dimmer | 192.168.40.49 (Eth) | ARTnet Node | xxx |   |
 |                 |                     |                 |                             |   |
-| staging-volumio1   | 192.168.40.61 (Wi-Fi) | Volumio (RPi3) | Volumio 2.129-2017-03-23-pi |   |
+| staging-volumio1   | 192.168.40.61 (Wi-Fi) | Raspberry Pi3 | Volumio 2.129-2017-03-23-pi |   |
 |                 |                   |                 |                             |   |
-| ponc-volumio1   | 192.168.40.81 (Wi-Fi) | Volumio (RPi3)  | Volumio 2.129-2017-03-23-pi |   |
+| ponc-volumio1   | 192.168.40.81 (Wi-Fi) | Raspberry Pi3 | Volumio 2.129-2017-03-23-pi |   |
 |                 |                   |                 |                             |   |
 | udooneogm??     | ?                 | UDOO Neo        | UDOObuntu 2.1.2?            | |
 | chipgm32        | 192.168.40.(DHCP) | C.H.I.P.        | Debian GNU/Linux 8 (jessie) | |

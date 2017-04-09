@@ -4,6 +4,7 @@
 - chat text https://t.me/joinchat/AAAAAEDMR-tn6fcPLTBd1A
 - APIs https://github.com/kuruho/projectname/wiki/APIs
 - UIs https://github.com/kuruho/projectname/wiki/UIs
+- HLA https://raw.githubusercontent.com/kuruho/dansuma/master/Hackaton_HLA.svg
 
 ### Project
 

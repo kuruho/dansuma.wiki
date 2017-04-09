@@ -10,6 +10,6 @@ Summary
 | chipgm32        | 192.168.40.(DHCP) | C.H.I.P.        | Debian GNU/Linux 8 (jessie) | |
 | itm-gpaolo-w10  | 192.168.40.(DHCP) | Dell Precision? | MS Windows 10 Professional  | @gmacario laptop |
 |                 |                   |                 |                             |   |
-| aws-hackathon   | 54.246.230.27     | AWS m4.xlarge   | Ubuntu 16.04 LTS            | Jenkins CI/CD, etc.|
+| aws-hackathon   | 54.246.230.27     | AWS m4.xlarge   | Ubuntu 16.04.2 LTS          | Jenkins CI/CD, etc.|
 
 <!-- EOF -->

@@ -1,6 +1,6 @@
 #### #0 Intro
 
-Let's get it straight: 86% of the people in this room will get to the age of 70. Even less, around 60%, will get to 80!  
+Let's get it straight: 86% of the people in this room will get to the age of 70. That's quite a bit, but less of us (around 60%) will get to 80! 
 Jokes aside this means that we will have less and less people in our friendship circle as time goes by.
 
 #### #1 Problem

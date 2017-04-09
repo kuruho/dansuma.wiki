@@ -13,7 +13,7 @@ git clone https://github.com/kuruho/frontend
 cd frontend
 npm install
 
-PORT=8000 WEBSOCKET=http://localhost:8001 npm start
+PORT=8000 WEBSOCKET_URL=http://localhost:8001 npm start
 ```
 
 Login on udooquad as user `ubuntu`

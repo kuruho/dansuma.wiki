@@ -5,8 +5,9 @@ Summary
 | kuruho-router   | 192.168.40.1 (Eth)  | Linksys WRT54GS | Factory Firmware x.y.z      | Wi-Fi Access Point, DHCP server |
 | kuruho-volumio1 | 192.168.40.10 (Eth) | Volumio (RPi3)  | Volumio 2.129?              | MicroSD card provided by Volumio Team |
 | kuruho-udooquad | 192.168.40.15 (Eth) | UDOO Quad       | Ubuntu 12.04 LTS (GNU/Linux 3.0.35 armv7l) | MicroSD card provided by UDOO Team |
+| kuruho-dimmer | 192.168.40.49 (Eth) | ARTnet Node | xxx |   |
 |                 |                     |                 |                             |   |
-| staging-volumio1   | 192.168.40.31 (Wi-Fi) | Volumio (RPi3) | Volumio 2.129-2017-03-23-pi |   |
+| staging-volumio1   | 192.168.40.61 (Wi-Fi) | Volumio (RPi3) | Volumio 2.129-2017-03-23-pi |   |
 |                 |                   |                 |                             |   |
 | ponc-volumio1   | 192.168.40.81 (Wi-Fi) | Volumio (RPi3)  | Volumio 2.129-2017-03-23-pi |   |
 |                 |                   |                 |                             |   |

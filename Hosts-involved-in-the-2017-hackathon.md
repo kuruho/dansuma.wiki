@@ -6,9 +6,9 @@ Summary
 | kuruho-volumio1 | 192.168.40.10 (Eth) | Volumio (RPi3)  | Volumio 2.129?              | MicroSD card provided by Volumio Team |
 | kuruho-udooquad | 192.168.40.15 (Eth) | UDOO Quad       | Ubuntu 12.04 LTS (GNU/Linux 3.0.35 armv7l) | MicroSD card provided by UDOO Team |
 |                 |                     |                 |                             |   |
-| staging-volumio1   | 192.168.40.31 (Wi-Fi) | Volumio (RPi3) |                             |   |
+| staging-volumio1   | 192.168.40.31 (Wi-Fi) | Volumio (RPi3) | Volumio 2.129-2017-03-23-pi |   |
 |                 |                   |                 |                             |   |
-| ponc-volumio1   | 192.168.40.81 (Wi-Fi) | Volumio (RPi3)  |                             |   |
+| ponc-volumio1   | 192.168.40.81 (Wi-Fi) | Volumio (RPi3)  | Volumio 2.129-2017-03-23-pi |   |
 |                 |                   |                 |                             |   |
 | udooneogm??     | ?                 | UDOO Neo        | UDOObuntu 2.1.2?            | |
 | chipgm32        | 192.168.40.(DHCP) | C.H.I.P.        | Debian GNU/Linux 8 (jessie) | |

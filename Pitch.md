@@ -16,7 +16,7 @@ In this scenario Dansuma finds its perfect habitat. By allowing its users to vot
 
 Dansuma is an integrated entertainment system dedicated to hosts of social gatherings where music is to be played.  
 Dansuma lifts the burden of having to select the perfect playlist for the customers and at the same time helps avoid the generic "easy listening" playlist that is bound to be made when time is a constrain.  
-In particular Dansuma is designed to help older people socialize and express their preferences in music but its versatility makes it suitable for any situation and for any target demographic.
+In particular Dansuma is designed to help older people socialize and express their preferences in music but its versatility makes it suitable for any situation and for any demographic target.
 
 #### #4 Product
 

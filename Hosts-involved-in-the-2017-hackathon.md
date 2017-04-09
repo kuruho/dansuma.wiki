@@ -1,0 +1,15 @@
+Summary
+
+| Hostname        | IP Address        | HW Brand/Model  | OS                          | Notes |
+|-----------------|-------------------|-----------------|-----------------------------|-------|
+| kuruho-router   | 192.168.40.1      | Linksys WRT54GS | Factory Firmware x.y.z      | Wi-Fi Access Point, DHCP server |
+| kuruho-volumio1 | 192.168.40.10     | Volumio (RPi3)  | Volumio 2.129?              | MicroSD card provided by Volumio Team |
+| kuruho-udooquad | 192.168.40.15     | UDOO Quad       | Ubuntu 12.04 LTS (GNU/Linux 3.0.35 armv7l) | MicroSD card provided by UDOO Team |
+|                 |                   |                 |                             |   |
+| udooneogm??     | ?                 | UDOO Neo        | UDOObuntu 2.1.2?            | |
+| chipgm32        | 192.168.40.(DHCP) | C.H.I.P.        | Debian GNU/Linux 8 (jessie) | |
+| itm-gpaolo-w10  | 192.168.40.(DHCP) | Dell Precision? | MS Windows 10 Professional  | @gmacario laptop |
+|                 |                   |                 |                             |   |
+| aws-hackathon   | 54.246.230.27     | AWS m4.xlarge   | Ubuntu 16.04 LTS            | Jenkins CI/CD, etc.|
+
+<!-- EOF -->

@@ -5,6 +5,7 @@
 - APIs https://github.com/kuruho/projectname/wiki/APIs
 - UIs https://github.com/kuruho/projectname/wiki/UIs
 - HLA https://github.com/kuruho/dansuma/blob/master/Hackaton_HLA.svg
+- CI/CD server http://build-hackathon.solarma.it:9080 (AWS instance available only during the Hackathon)
 
 ### Project
 
